@@ -11,7 +11,7 @@ import {
 
 function NavegationMobile(){
     return (
-        <div className="flex justify-end p-3 mb-8">
+        <div className="flex justify-end p-3 mb-8 sm:hidden">
             <DropdownMenu>
                 <DropdownMenuTrigger asChild>
                     <TextAlignJustify className="cursor-pointer"/>
@@ -44,7 +44,7 @@ function NavegationMobile(){
 
 function NavegationDesktop(){
     return (
-        <nav className="flex justify-end mt-6 mr-14 mb-32">
+        <nav className="hidden sm:flex justify-end sm:mt-6 sm:mr-14 sm:mb-32">
             <ul className="flex gap-4 font-heebo text-xl font-semibold">
                 <li>
                     <a href="#">Works</a>
@@ -66,7 +66,11 @@ export default function Navegation(params) {
     const isMobile = useIsMobile()
     return (
         <>
-            {isMobile ? <NavegationMobile/> : <NavegationDesktop/>}
+            {/* Mobile */}
+            <NavegationMobile />
+            {/* Desktop */}
+            <NavegationDesktop />
+            
         </>
     )
 }
