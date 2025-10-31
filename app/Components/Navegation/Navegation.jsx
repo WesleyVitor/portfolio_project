@@ -44,9 +44,22 @@ function NavegationMobile(){
 
 function NavegationDesktop(){
     return (
-        <div>
-            OI
-        </div>
+        <nav className="flex justify-end mt-6 mr-14 mb-32">
+            <ul className="flex gap-4 font-heebo text-xl font-semibold">
+                <li>
+                    <a href="#">Works</a>
+                </li>
+                <li>
+                    <a href="#">Blog</a>
+                </li>
+                <li>
+                    <a href="#">Personal Projects</a>
+                </li>
+                <li>
+                    <a href="#">Contacts</a>
+                </li>
+            </ul>
+        </nav>
     ) 
 }
 export default function Navegation(params) {
