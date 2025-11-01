@@ -12,7 +12,7 @@ function StartContentMobile({title, description}) {
 
 function StartContentDesktop({title, description}) {
     return (
-        <div className="hidden sm:flex items-center justify-center sm:mx-28 sm:mt-36 sm:gap-10">
+        <div className="hidden sm:flex items-center justify-center sm:gap-96 sm:mt-36 sm:mx-28">
             <div>
                 <h1 className="font-heebo max-w-xs font-bold text-3xl">{title}</h1>
                 <p className="mt-4 max-w-xl text-muted-foreground text-justify">{description}</p>
