@@ -1,5 +1,6 @@
 
 import Navegation from "./Components/Navegation/Navegation";
+import RecentPosts from "./Components/RecentPosts/RecentPosts";
 import StartContent from "./Components/StartContent/StartContent";
 
 
@@ -7,11 +8,8 @@ export default function Home() {
   return (
     <div >
       <Navegation/>
-      
       <StartContent/>
-      <div>
-        Posts Recentes
-      </div>
+      <RecentPosts/>
       <div>
         Work
       </div>
