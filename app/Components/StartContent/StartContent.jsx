@@ -23,8 +23,11 @@ function StartContentDesktop({title, description}) {
                     <Link target="_blank" href="https://github.com/WesleyVitor" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
                         Github
                     </Link>
-                    <Link target="_blank" href="https://github.com/WesleyVitor" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
+                    <Link target="_blank" href="https://medium.com/@wesleydemorais" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
                         Medium
+                    </Link>
+                    <Link target="_blank" href="https://dev.to/wesleymorais" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
+                        Dev.to
                     </Link>
                 </div>
             </div>
@@ -35,7 +38,11 @@ function StartContentDesktop({title, description}) {
 
 export default function StartContent(params) {
     const title = "Hi, I am Wesley, Software Engineer"
-    const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dictum, mauris eget semper vulputate, dolor sapien dictum urna, vitae rhoncus turpis erat non turpis."
+    const description = `
+    I am a backend developer passionate about using technology to solve real-world problems.\n
+    Experienced with Python, Django, and PostgreSQL.
+    Currently exploring applied AI (GenAI, RAG, LLMs) and sharing insights through technical writing.\n
+    `
     return (
         <>
             <StartContentMobile title={title} description={description}/>
