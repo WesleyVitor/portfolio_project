@@ -71,8 +71,7 @@ function RecentPostsDesktop() {
 }
 
 export default function RecentPosts(params) {
-    const title = "Hi, I am Wesley, Software Engineer"
-    const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dictum, mauris eget semper vulputate, dolor sapien dictum urna, vitae rhoncus turpis erat non turpis."
+    
     return (
         <>
             <RecentPostsMobile />

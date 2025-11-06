@@ -98,8 +98,7 @@ function FeaturedWorksDesktop() {
 }
 
 export default function FeaturedWorks(params) {
-    const title = "Hi, I am Wesley, Software Engineer"
-    const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dictum, mauris eget semper vulputate, dolor sapien dictum urna, vitae rhoncus turpis erat non turpis."
+    
     return (
         <>
             <FeaturedWorksMobile />

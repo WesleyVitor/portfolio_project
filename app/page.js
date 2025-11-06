@@ -1,4 +1,5 @@
 
+import Contacts from "./Components/Contacts/Contacts";
 import FeaturedWorks from "./Components/FeaturedWorks/FeaturedWorks";
 import Navegation from "./Components/Navegation/Navegation";
 import RecentPosts from "./Components/RecentPosts/RecentPosts";
@@ -12,9 +13,7 @@ export default function Home() {
       <StartContent/>
       <RecentPosts/>
       <FeaturedWorks/>
-      <div>
-        Contato
-      </div>
+      <Contacts/>
     </div>
   );
 }
