@@ -1,5 +1,5 @@
 import Image from "next/image";
-
+import Link from "next/link";
 function StartContentMobile({title, description}) {
     return (
         <div className="flex flex-col items-center justify-center sm:hidden">
@@ -16,6 +16,17 @@ function StartContentDesktop({title, description}) {
             <div>
                 <h1 className="font-heebo max-w-xs font-bold text-3xl">{title}</h1>
                 <p className="mt-4 max-w-xl text-muted-foreground text-justify">{description}</p>
+                <div className="flex items-center justify-start gap-2 mt-12 pb-6">
+                    <Link target="_blank" href="https://www.linkedin.com/in/wesleydemorais/" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
+                        Linkedin
+                    </Link>
+                    <Link target="_blank" href="https://github.com/WesleyVitor" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
+                        Github
+                    </Link>
+                    <Link target="_blank" href="https://github.com/WesleyVitor" className="px-4 py-1 rounded-2xl bg-year-work text-white text-bold font-heebo cursor-pointer">
+                        Medium
+                    </Link>
+                </div>
             </div>
             <Image width={243} height={243} src="https://github.com/WesleyVitor.png" alt="Wesley Vitor's avatar" className="rounded-full" />
         </div>

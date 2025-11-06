@@ -52,7 +52,7 @@ function FeaturedWorksDesktop() {
     return (
         
         <div className="hidden sm:flex flex-col items-center px-4 py-2">
-            <span className="font-heebo text-sm font-light leading-10 text-recent-posts-title w-full max-w-1/2">Featured works</span>
+            <span className="font-heebo text-xl font-light leading-10 text-recent-posts-title">Featured works</span>
             <div className="w-full max-w-1/2">
                 <div className="pb-3 mt-3">
                     <div className="flex flex-col gap-2">
